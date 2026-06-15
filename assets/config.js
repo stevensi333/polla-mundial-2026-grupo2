@@ -9,6 +9,6 @@
 //  Do NOT put the "service_role" key here.
 // -----------------------------------------------------------------
 window.APP_CONFIG = {
-  SUPABASE_URL: "https://wbsxrwqmpoxrrnceuswr.supabase.co",
-  SUPABASE_ANON_KEY: "sb_publishable_f5OT_XxsEr8uEMS7YbTt-A_-9BqXv7t",
+  SUPABASE_URL: "https://kdsiprkvyhnmnxjucjxf.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_SqOr5d9NvkZ_syDIquJ-vw_Ac7fzTwU",
 };
